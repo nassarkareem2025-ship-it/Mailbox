@@ -15,7 +15,7 @@ const posts = [
 I miss you so much baby. Today has been so hard without you. I keep thinking about you, I keep looking at your pictures, I keep reading your letter. I hate being without you habibti`
     },
     {
-        date: "2026-9-21",
+        date: "2026-09-21",
         message: `Hi baby I know you're having a rough morning and you don't feel that you look the best and you don't feel the best and you feel that people aren't appreciating you. But I just wanted you to know that I appreciate you and I love you so much and I always think you're so so so so pretty. I love everything about you and I love everything that you put on. I love all of your clothes and all of your outfits and you're always so cute. Your hair always looks good to me baby and your lips always look good to me and your face is always so cute and I always love your eyes so much baby. I just wanted you to know because I want to make your day better and I hope I can do that today. When we're married I'm gonna make your day better every single day. You'll never have a bad morning if I'm there baby. I'll always want to make your morning better and your day better and I always want you to start your day off right. I never want you to think that you're not pretty and I'll always make sure that you don't think that baby. Because you're so so gorgeous and you're just so beautiful to me. And the fact that you say these things about yourself it makes me sad because you don't see how much I'm infatuated with you and how you look. And I wish you would just know because you would never doubt yourself. Have a good day my darling. I'll see you soon and I'll try my best to make your day better. I love you❤️`
     },
     {
