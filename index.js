@@ -1,0 +1,83 @@
+// To add a blog, copy one { ... } block, paste it at the top of the list,
+// and change the text. Dates are written as year-month-day.
+// Use backticks ` ` around the message so it can span several lines.
+const posts = [
+    {
+        title: "Just because",
+        date: "2026-12-11",
+        message: `I made you your own little page just for you.
+        come back here whenever you miss me.`
+    },
+    {
+        date: "2026-10-26",
+        message: `Good morning my love, it’s the first day that we cannot talk. I miss you so much, I woke up today without a text, except from your mother. I guess i’ll take what I can get. I’m really worried about you, I ruined your life so I have to find a way to keep you in school. Honestly, that’s my main concern before anything. I love you so much, I’ll bring us back together. The halal way is the best and only way now and it should’ve been our first choice. I’ll bring our families together.
+
+I miss you so much baby. Today has been so hard without you. I keep thinking about you, I keep looking at your pictures, I keep reading your letter. I hate being without you habibti`
+    },
+    {
+        date: "2026-08-11",
+        message: `روزا روزا رزوزتي
+
+My sweet girl, my love, my pretty girl, my baby girl. It’s hurts for me to see you so sad these past few days. Just know that Allah has not abandoned you, nor will he ever. He is the King, the most high, the ever providing, and the source of peace. To him is all what’s in the heavens and the earth. And he loves us, he who is the sustainer, the independent, the absolutely pure and perfect loves us so much. 70 times more than our own mothers, I’m sure you know all this, but we could all use a reminder. And I hope you become closer to him through me, so we can become closer to him together. I ask allah every day to write you from my naseeb, and by allah when you are written for me I will give you the stable life you deserve. I will give you the comfortability you deserve, the love you deserve, the attention you deserve. because my heart is broken hearing what you’re going through, no matter how much you say it’s fine or i’ll be alright. I’ll always care for you, I’ll always wanna talk, i’ll always wanna understand you, i’ll always wanna work on things with you, i’ll always wanna repair things with you, and i’ll never ever ever stop trying until my last breath is drawn. I just need you to talk to me, to tell me what’s troubling us, to tell me what’s bothering us, to tell me why we’re sad or angry or hurt and whatever it is. Because I wanna know how to act and what to do so we can get past this. I know it’s hard, and you’re so used to dealing with it yourself. But now that we’re together you have me, use me, no matter how far I am, no matter what I’ll do what I can. Because I can’t have my sweet girl upset without me knowing that’s terrible. So please, talk to me.
+
+Kisses,
+Kareem`
+    },
+    {
+        date: "2026-08-07",
+        message: `To my sweet girl,
+
+Hi my love, I just woke up from a few big naps. There’s still 7 hours left in the flight, but I miss you very terribly so I have to write you. I  keep thinking about you and dreaming about you. Dreams about you being next to me finally, us being in each other’s arms. My goodness how badly I wanna hold my girl, my arms feel too empty for this. It’s funny we’re passing over the Faroe islands on the map, somewhere i’d love to go with you. I’d love to walk with you somewhere beautiful where you can’t talk about whatever you’re feeling and I can listen all day. I wanna listen to you, no matter what it is you talk about. As long as you look at me with those pretty eyes from time to time. We can ride horses in the mountains of pakistan or kazakhstan. And I can watch you be all beautiful, truth is all i need to watch you be beautiful is to be next you, no traveling no wedding dresses needed.  I just wanna cup your face and kiss you a thousand times all over. The song i’m listening to doesn’t help rn, El hob elly kan mayada el hennawy. How come I’m feeling all types of love rn and I can’t have you? I hope our engagement is so soon, like really soon. Because I won’t be able to handle this habibti. I need this, I need you, I need us to work. Which I have no doubt about, we’ll get things to work no matter what, no matter what comes between us no matter how far we’re separated. I only want you, so it’s all or nothing, and If you need me to reassure you a million times I will do so. You just must not understand how badly I want you. And that’s okay it’s a big thing to wrap your head around, but I wanna be perfect for you, and I wanna make you the happiest girl in the world. I wanna do all those acts of service i always romanticize, i wanna cook you dinner and feed it to you, I wanna get you a bouquet of flowers on a random tuesday, I wanna surprise you with your favorite things when you least expect it, I wanna be your stress relief when you have a bad day. Please run to me when you have a bad day my love, I wanna help so badly.
+
+There’s about 3 hours left in the flight. I slept for most of it so it was a good decision not to sleep last night. As soon as I sat down in the seat I fell asleep until my arm went numb. I’m trying to watch some movie on here but I can’t stop thinking about you. I don’t even have anything to say other than I want you so much. I miss my pretty girl, i miss her so much. I make dua to Allah to write our names next to each other, ONLY Allah can make this happen and I mustn’t lose sight of that and you can’t either if we wanna do this. We need each other.
+
+I miss youu soo muchhhh. I’m listening to warda. I wanna sit down somewhere and listen with you, while I play some soft tabla. And we can just be happy in each others presence. Also it’d be really hot to see you dance for me. But I wanna listen to old arabi love songs with you because those are the best love songs. I wish i could just hold you in my lap while we listen.`
+    },
+    {
+        date: "2026-08-04",
+        message: `The way you say things, the way you talk to me, the way you make me feel like the only man in the world. It makes my bones melt, my composure loose, my eyes cloudy, my heart quick, my mind stop, you insensate me. Somehow when I lose my grip on the world it’s the best feeling ever. I can’t move, can’t think, can’t look, can’t recognize, can’t contemplate. The only thing I can do is gasp for air, because it’s the only thing keeping me alive at that point.
+
+عشق موت. فيني معك عشق موت. ولو حكيت للبحر عن العشق الي عطيتيني ياها، كان البحر ترك سمكها و قذائفها وتابعتني. ولو حكيت للسماء عن العشق، كان ترك غيومها و نجومها وتابعتني`
+    },
+    {
+        date: "2026-07-31",
+        message: `سلمي حبيبتي،
+
+I’m writing this right under the last one so I thought to put the date up there if i’m making this a regular thing. I wanna tell you about what surprised me these last few days. I genuinely convinced myself months ago that you weren’t nice. As soon as we started talking again I realized how wrong I was. You’re not just nice you’re like a jar oh honey, and I’m a bear. What i’m saying is that I’ve never seen something so sweet in my entire life and I think i’m becoming addicted. I’m sorry for thinking that in the first place, because I think we both got the wrong impression of each other. I don’t think you understand how emotional I get when i read all the nice things that you send me. I’m really exposing myself when i say this but i’ve genuinely shed tears so many times while we text. I’ve only dreamt of someone saying things like what you say to me. You have no idea how much it means to me and how weak you have me. Just today I was walking around trying to find the lobby, then you woke up and you apologized and you were being so sweet it was honestly the most difficult i’ve ever found it in my life to walk. I was in public and there was people so i’ve never held back tears harder either. Needlessly to say my love you have me so hopelessly falling for you. It’s honestly scary, i’ve never felt so un in control of my feelings and even my body. I mean I literally lost my appetite earlier because I thought I messed up. Which was why I was so glad to see you were in a better mood when you woke up. This time i’m for sure it’s forever, my life will already go sideways if I go too long without talking to you. So that’s pretty evident, and i can’t wait. Don’t ever think that I’ll stop loving you in the future if the romance dies down, alhamdulilah I’m a muslim and I take a responsibility when get married and that’s to always love, respect, and provide for you for the sake of Allah. Which means I can say confidently that you’ll always be my sweet girl.`
+    },
+    {
+        date: "Before I texted you",
+        message: `hey roza
+
+I know our situation is very strange. And I really went the wrong way about things but I’m honestly just as confused as you are about everything, I’m not gonna be prideful and deny that i don’t have it all figured out. I try to make sense of things in my mind but then it pretty much fails every time. All I know is that I think about you all the time. i don’t know why if im being honest, i always tell myself that you and I just don’t get along and that we’d never understand each other in a relationship. I feel that we think differently, but i’m still drawn to you immensely. I go through the cycle of thinking that we’ll never be a thing because we’re just too different to not imagining my future without you. I think it’s because I blame myself for what happened fully. I know I was upset, and offended by something, and feeling hurt somehow. But I threw it all away in that moment. And I do believe allah protected us, and I hope he continues to do so in the way he sees fit. But I hope he brings us back together in the way he sees fit as well. I’m just confused on how to go about things, as you might’ve noticed. Maybge the best thing is to wait until I can tell my parents i’m talking to someone. As long as they know that’s the best way. I don’t wanna stay quiet until long in the future just to find out some rando came and snatched you away. Because deep down I don’t want anyone else for you. I don’t want some young capitalist in chicago for you, or especially some fuck boy D2 soccer player. In all seriousness, I think about you enough to write to you on a flight to egypt, and that says something because i’m not exactly an author. I never liked how we ended things last time either because I felt like I was an ai model talking to you. But I wanted to be as clear as possible so i guess I had to, the way im writing now is me, purely. I don’t know if i’d show this to you I might just chicken out of texting you tomorrow`
+    },
+];
+
+const container = document.getElementById("posts");
+
+for (const post of posts) {
+    const article = document.createElement("article");
+    article.className = "post";
+
+    const date = document.createElement("time");
+    date.dateTime = post.date;
+    // The added time keeps the date from shifting a day in some time zones.
+    date.textContent = new Date(post.date + "T00:00:00").toLocaleDateString("en-US", {
+        month: "long",
+        day: "numeric",
+        year: "numeric"
+    });
+
+    const message = document.createElement("p");
+    message.textContent = post.message;
+
+    // Titles are optional, so only add a heading when the post has one.
+    if (post.title) {
+        const title = document.createElement("h2");
+        title.textContent = post.title;
+        article.append(title);
+    }
+
+    article.append(date, message);
+    container.append(article);
+}
