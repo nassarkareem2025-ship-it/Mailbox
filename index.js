@@ -1,5 +1,6 @@
 // To add a blog, copy one { ... } block, paste it at the top of the list,
 // and change the text. Dates are written as year-month-day.
+// To show a time too, add a line like time: "21:30", (24-hour clock, so 9:30 PM).
 // Use backticks ` ` around the message so it can span several lines.
 const posts = [
     {
@@ -11,6 +12,7 @@ const posts = [
     {
         title: "I miss you",
         date: "2026-12-14",
+        time: "2:00",
         message: `Hi my darling girl, 
         I know you have a big wawa right now and things suck. I'm truly truly so angry that this happened. I would never let you get hurt like this or even go without medical
         attention. Pride really is cancer. But I'm not going to spend this letter complaining about what's out of our control. I'm truly so sorry that you're going through this and
@@ -78,13 +80,28 @@ for (const post of posts) {
     article.className = "post";
 
     const date = document.createElement("time");
-    date.dateTime = post.date;
-    // The added time keeps the date from shifting a day in some time zones.
-    date.textContent = new Date(post.date + "T00:00:00").toLocaleDateString("en-US", {
-        month: "long",
-        day: "numeric",
-        year: "numeric"
-    });
+    // The time is optional. Using midnight when there is none keeps the date
+    // from shifting a day in some time zones.
+    const when = new Date(post.date + "T" + (post.time || "00:00"));
+
+    if (isNaN(when)) {
+        // Not a real date (like "Before I texted you"), so show it as written.
+        date.textContent = post.date;
+    } else {
+        date.dateTime = post.time ? post.date + "T" + post.time : post.date;
+        date.textContent = when.toLocaleDateString("en-US", {
+            month: "long",
+            day: "numeric",
+            year: "numeric"
+        });
+
+        if (post.time) {
+            date.textContent += " at " + when.toLocaleTimeString("en-US", {
+                hour: "numeric",
+                minute: "2-digit"
+            });
+        }
+    }
 
     const message = document.createElement("p");
     message.textContent = post.message;
