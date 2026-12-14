@@ -9,14 +9,24 @@ const posts = [
         come back here whenever you miss me.`
     },
     {
+        title: "I miss you",
+        date: "2026-12-14",
+        message: `Hi my darling girl, 
+        I know you have a big wawa right now and things suck. I'm truly truly so angry that this happened. I would never let you get hurt like this or even go without medical
+        attention. Pride really is cancer. But I'm not going to spend this letter complaining about what's out of our control. I'm truly so sorry that you're going through this and
+        it's partly if not fully my fault. I'm just ever so thankful that you still choose me despite the hardship that's caused you. It only makes me ever so sure of you because
+        now I know no matter what I'll always have you. I wanna make it better for you baby girl. I want you to know that you're the most perfect girl there could ever be.
+        You're the sweetest, kindest, most caring, most compassionate, most patient, most beautiful and wonderful person I've ever met. And I'm ever so thankful that you chose me
+        because I would choose you for every lifetime that I live. I want to be together in every way we can be. I want to be 2 bunnies in love, 2 bissas in love, 2 squirrels in love,
+        and the 2 of us in love and any other way we can be. In this life and the next I want to spend my days with you. I ask Allah to unite us together in life, I ask Allah to unite
+        us together on the day of judgement, I ask Allah to protect us in our life together. Ameen and Allah is the provider and the sustainer. May Allah protect you right now through your
+        hardship and I'll always be here through every single one. I love you forever and ever and ever sweetie baby💖❤️🥰❤️🥰❤️🥰💖`
+    },
+    {
         date: "2026-10-26",
         message: `Good morning my love, it’s the first day that we cannot talk. I miss you so much, I woke up today without a text, except from your mother. I guess i’ll take what I can get. I’m really worried about you, I ruined your life so I have to find a way to keep you in school. Honestly, that’s my main concern before anything. I love you so much, I’ll bring us back together. The halal way is the best and only way now and it should’ve been our first choice. I’ll bring our families together.
 
 I miss you so much baby. Today has been so hard without you. I keep thinking about you, I keep looking at your pictures, I keep reading your letter. I hate being without you habibti`
-    },
-    {
-        date: "2026-09-21",
-        message: `Hi baby I know you're having a rough morning and you don't feel that you look the best and you don't feel the best and you feel that people aren't appreciating you. But I just wanted you to know that I appreciate you and I love you so much and I always think you're so so so so pretty. I love everything about you and I love everything that you put on. I love all of your clothes and all of your outfits and you're always so cute. Your hair always looks good to me baby and your lips always look good to me and your face is always so cute and I always love your eyes so much baby. I just wanted you to know because I want to make your day better and I hope I can do that today. When we're married I'm gonna make your day better every single day. You'll never have a bad morning if I'm there baby. I'll always want to make your morning better and your day better and I always want you to start your day off right. I never want you to think that you're not pretty and I'll always make sure that you don't think that baby. Because you're so so gorgeous and you're just so beautiful to me. And the fact that you say these things about yourself it makes me sad because you don't see how much I'm infatuated with you and how you look. And I wish you would just know because you would never doubt yourself. Have a good day my darling. I'll see you soon and I'll try my best to make your day better. I love you❤️`
     },
     {
         date: "2026-08-11",
@@ -26,6 +36,10 @@ My sweet girl, my love, my pretty girl, my baby girl. It’s hurts for me to see
 
 Kisses,
 Kareem`
+    },    
+    {
+        date: "2026-09-21",
+        message: `Hi baby I know you're having a rough morning and you don't feel that you look the best and you don't feel the best and you feel that people aren't appreciating you. But I just wanted you to know that I appreciate you and I love you so much and I always think you're so so so so pretty. I love everything about you and I love everything that you put on. I love all of your clothes and all of your outfits and you're always so cute. Your hair always looks good to me baby and your lips always look good to me and your face is always so cute and I always love your eyes so much baby. I just wanted you to know because I want to make your day better and I hope I can do that today. When we're married I'm gonna make your day better every single day. You'll never have a bad morning if I'm there baby. I'll always want to make your morning better and your day better and I always want you to start your day off right. I never want you to think that you're not pretty and I'll always make sure that you don't think that baby. Because you're so so gorgeous and you're just so beautiful to me. And the fact that you say these things about yourself it makes me sad because you don't see how much I'm infatuated with you and how you look. And I wish you would just know because you would never doubt yourself. Have a good day my darling. I'll see you soon and I'll try my best to make your day better. I love you❤️`
     },
     {
         date: "2026-08-07",
