@@ -10,6 +10,22 @@ const posts = [
         come back here whenever you miss me.`
     },
     {
+        title: "I hate being separated",
+        date: "2026-12-14",
+        time: "17:53",
+        message: `Hi my darling girl, 
+        Last night, I got really upset over something you mentioned and today I'm paying the price. My pride told me to stay upset until I get my way but I can't be away from you so long without 
+        feeling empty. Today sucked, today was nothing but me hating life. I messed my sleep schedule up again because I couldn't sleep, I woke up at around 12:00, and spent the day moping around with 
+        the worst heaviness in my chest.Mama complimented the soccer ball and said it looks nice on the shelf. All it takes is reading one sentence of any note you send me before I'm uncontrollably in tears.
+        I miss you so much and today was just the worst day and I really need you. I don't wanna be mad anymore. I don't even care, I just wanna be with my baby again. I keep the little bissa drawing saved and
+        close to my heart at all times. I love looking at it when I miss you. And the note that came with it just melts my heart the way the sun melts into the horizon. Tears come to my eyes, and I lose the ability to 
+        stand on my own two feet. My breathing becomes inconsistent and my voice becomes strained. My whole body longs for you the way low tide longs for the sea to return bringing it's life and nutrients. Without you I'm
+        empty and unkempt. I long to hear from you again my darling girl, I hope you see this because I'm nervous to text you. So you were right in the end. I love you and I hope we can make up today❤️‍🩹
+        
+      Kisses,
+      Keemy, bissa, bunny, habibi, sweet boy, sweetie baby, darling`
+    },
+    {
         title: "I miss you",
         date: "2026-12-14",
         time: "2:00",
