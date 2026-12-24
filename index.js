@@ -10,6 +10,15 @@ const posts = [
         come back here whenever you miss me.`
     },
     {
+        title: "I wanna love you",
+        date: "2026-12-24",
+        message: `Hi my Darling girl,
+I miss you so much. I want today to be a better day, I get it looks like today I'm giving you attention just because you're upset about yesterday but that's not at all what's happening. It is true that I want today to be better because I missed you so much yesterday too. I just wanna see what's going on with you today bissa. It's okay if you're upset, but that doesn't mean that we love and care about each other any less and alhamdulilah for that. I hope things get better today and I hope I can better show you how much I love you today and every day forever. I wish I could bring you some flowers and some homemade cookies right now, not because you're upset at me. Because you feel sad and I always want to cheer you up when you're sad. You're my little bissa and I hate to see you sad whether it's because of me or anything else happening. I want to make every day happy for you. I love you sososososososo much. I miss you sosososososso much and I can't wait to make you the happiest little bissa in the whole wide world. kisskisskisskisskisskisskisskisskisskisskisskisskisskisskisskiss❤️❤️❤️❤️❤️❤️❤️
+
+I love yew,
+Keemy, bissa, Habibi, hayati, sweet boy, darling boy`
+    },
+    {
         title: "I hate being separated",
         date: "2026-12-14",
         time: "17:53",
@@ -98,13 +107,15 @@ for (const post of posts) {
     const date = document.createElement("time");
     // The time is optional. Using midnight when there is none keeps the date
     // from shifting a day in some time zones.
-    const when = new Date(post.date + "T" + (post.time || "00:00"));
+    // padStart lets "2:00" work as well as "02:00".
+    const time = (post.time || "00:00").padStart(5, "0");
+    const when = new Date(post.date + "T" + time);
 
     if (isNaN(when)) {
         // Not a real date (like "Before I texted you"), so show it as written.
         date.textContent = post.date;
     } else {
-        date.dateTime = post.time ? post.date + "T" + post.time : post.date;
+        date.dateTime = post.time ? post.date + "T" + time : post.date;
         date.textContent = when.toLocaleDateString("en-US", {
             month: "long",
             day: "numeric",
