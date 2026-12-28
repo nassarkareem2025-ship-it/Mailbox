@@ -8,18 +8,59 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="hero">
+    <!-- Anniversary screen. To bring the mailbox back, delete this section and
+         anniversary.js, then remove the three "hidden" words below. -->
+    <section class="anniversary">
+        <div class="heart" aria-hidden="true">&#10084;</div>
+        <h1>Happy Anniversary, my darling.</h1>
+        <p>Will you be mine forever?</p>
+        <div class="answers">
+            <button type="button" id="yes">Yes</button>
+            <button type="button" id="no">No</button>
+        </div>
+    </section>
+
+    <!-- The page behind Yes. Write the letter between <p> and </p>.
+         Photos go in the photos folder, named 1.jpg to 6.jpg. -->
+    <section class="letter" hidden>
+        <div class="photos">
+            <img src="photos/1.jpg" alt="Drawing of a big-eyed kitten with hearts" onerror="this.replaceWith(Object.assign(document.createElement('div'), { textContent: 'photos/1.jpg' }))">
+            <img src="photos/2.jpg" alt="The two of us smiling in a selfie, in leopard print" onerror="this.replaceWith(Object.assign(document.createElement('div'), { textContent: 'photos/2.jpg' }))">
+            <img src="photos/3.jpg" alt="The two of us in the back of a car at night" onerror="this.replaceWith(Object.assign(document.createElement('div'), { textContent: 'photos/3.jpg' }))">
+        </div>
+        <article class="post">
+            <h2 tabindex="-1">6 months</h2>
+            <p>Dear Rosa,
+
+Wow, it's really been 6 months Razooz. This has all only felt like a few moments passing. The ups and downs have been amazing having you to go through them with. I wish I could give you this in person along with a bouquet of flowers and chocolates but this will have to do.
+
+I just want to say how grateful I am to have you. You're really the most caring and kind person I know and even thinking about you gets me all giddy. I love you so much and I hope our anniversary will be as good as it can be with us being far from each other. But it's honestly only you that can make me this happy not a vacation. I walked into my room and found all the things that were meant for us to do together and only got sad. The robes, the glasses(ik we don't drink but still), the bath, the slippers, the shower. I would rather have all that with you my love. I remember our first day seeing each other and how you looked as soon as you got to the back of the car and extended your arms out to me, the feeling is like no other. I genuinely couldn't believe my eyes, you were really there, within arms reach. That feeling doesn't change even now every time that I see you. I don't think it ever will. I jumped into your embrace so quickly and held you so tight. I loved that day and I know I'll love all of our time together going forward. In this life and the next Habibti.
+
+I just wanna say how much I love you and how much you mean to me. I wake up and go to sleep thinking about you and our future. Any time I think about life you're in the picture. I want to make you happy with me in this life together because you make me so happy without even trying sweet girl. I love you so much and I hope I can make your day the happiest of all.
+
+Love,
+Kareem</p>
+        </article>
+        <div class="photos">
+            <img src="photos/4.jpg" alt="Pencil drawing of a kitten under a handwritten note" onerror="this.replaceWith(Object.assign(document.createElement('div'), { textContent: 'photos/4.jpg' }))">
+            <img src="photos/5.jpg" alt="A white kitten and a brown kitten on a couch by a Christmas tree" onerror="this.replaceWith(Object.assign(document.createElement('div'), { textContent: 'photos/5.jpg' }))">
+            <img src="photos/6.jpg" alt="A blushing kitten looking up" onerror="this.replaceWith(Object.assign(document.createElement('div'), { textContent: 'photos/6.jpg' }))">
+        </div>
+    </section>
+
+    <header class="hero" hidden>
         <div class="heart" aria-hidden="true">&#10084;</div>
         <h1>Hi Baby Girl</h1>
         <p> My little mailbox just for you</p>
     </header>
 
-    <main id="posts" class="posts">
+    <main id="posts" class="posts" hidden>
 
     </main>
 
-    <footer>Made just for you hayati💖</footer>
+    <footer hidden>Made just for you hayati💖</footer>
 
     <script src="index.js"></script>
+    <script src="anniversary.js"></script>
 </body>
 </html>

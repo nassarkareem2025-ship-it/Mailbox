@@ -87,6 +87,111 @@ footer {
     font-size: 0.9rem;
 }
 
+.anniversary {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Wraps the headline before it reaches the side hearts. */
+.anniversary h1 {
+    max-width: 640px;
+}
+
+.anniversary p {
+    font-size: 1.4rem;
+}
+
+.answers {
+    display: flex;
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.answers button {
+    min-width: 110px;
+    padding: 12px 28px;
+    font: inherit;
+    font-size: 1.2rem;
+    border: 2px solid var(--accent);
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+#yes {
+    background: var(--accent);
+    color: #fff;
+}
+
+#no {
+    background: var(--card);
+    color: var(--accent);
+    transition: transform 0.15s ease-out;
+    touch-action: none;
+}
+
+.anniversary[hidden],
+.letter[hidden] {
+    display: none;
+}
+
+.letter {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr) minmax(0, 1fr);
+    max-width: 1280px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: start;
+    gap: 24px;
+    padding: 48px 100px;
+}
+
+.photos {
+    display: grid;
+    gap: 24px;
+}
+
+.photos > * {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border: 8px solid var(--card);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(224, 86, 122, 0.2);
+}
+
+.photos > div {
+    display: grid;
+    place-content: center;
+    color: var(--muted);
+}
+
+/* Narrower screens: letter first, then the photos two across. */
+@media (max-width: 900px) {
+    .letter {
+        grid-template-columns: 1fr 1fr;
+        padding: 24px 20px;
+        max-width: 680px;
+        margin: 0 auto;
+    }
+
+    .letter .post {
+        grid-column: 1 / -1;
+        order: -1;
+        margin: 0;
+    }
+
+    .photos {
+        align-content: start;
+    }
+}
+
 /* Hearts down both sides. They stay in place while the page scrolls. */
 body::before,
 body::after {
